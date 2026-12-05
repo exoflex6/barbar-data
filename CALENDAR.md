@@ -39,7 +39,7 @@ Each date appears once in `days` and has up to **two events**:
 }
 ```
 
-These are examples, not scheduled opening dates. The actual initial events remain **Server Start on December 20, 2026 at 2:30 PM Pacific** and **Border Fall on January 9, 2027 without a specific time**. No Nether/End opening dates have been announced by this file.
+These are examples, not scheduled opening dates. Scheduled events are **Server Start on December 20, 2026 at 2:30 PM Pacific**, **End Fight on December 27, 2026 at 4:00 PM Pacific**, and **Border Fall on January 9, 2027 without a specific time**. No Nether/End opening dates have been announced by this file.
 
 The top-level fields are `version`, `title`, `startDate`, `endDate`, `timeZone`, and `days`. Time zone is `America/Los_Angeles`. Dates use `YYYY-MM-DD`, must be unique and within the displayed range. Dates with no entry are empty. Keep `version: 2`, at most six Sunday-start rows/42 cells, titles up to 48 characters, descriptions up to 180, and the file below 64 KB. Use valid JSON with no trailing commas.
 
