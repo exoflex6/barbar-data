@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "title": "Barbar Events",
+  "startDate": "2026-12-20",
+  "endDate": "2027-01-09",
+  "timeZone": "America/Los_Angeles",
+  "days": [
+    {
+      "date": "2026-12-20",
+      "events": [
+        {"title": "Server Start", "time": "14:30", "style": "special", "description": "Barbar begins. See you on the server!"}
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "events": [
+        {"title": "Border Fall", "style": "special", "description": "The border falls. Time to be announced."}
+      ]
+    }
+  ]
+}
