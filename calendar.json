@@ -18,6 +18,17 @@
       ]
     },
     {
+      "date": "2026-12-27",
+      "events": [
+        {
+          "title": "End Fight",
+          "time": "16:00",
+          "color": "#B388FF",
+          "special": true
+        }
+      ]
+    },
+    {
       "date": "2027-01-09",
       "events": [
         {
