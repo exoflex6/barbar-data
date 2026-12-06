@@ -18,12 +18,34 @@
       ]
     },
     {
+      "date": "2026-12-22",
+      "events": [
+        {
+          "title": "Nether Opens",
+          "time": "14:00",
+          "color": "#FF8844",
+          "special": true
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "events": [
         {
           "title": "End Fight",
           "time": "16:00",
           "color": "#B388FF",
+          "special": true
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "events": [
+        {
+          "title": "Wither Fight",
+          "description": "Time to be announced.",
+          "color": "#FF79B0",
           "special": true
         }
       ]
