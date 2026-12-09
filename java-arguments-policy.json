@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "minecraft": ["26.3", "26.2", "1.21.11"],
+  "requiredArguments": [
+    "-XX:+DisableAttachMechanism",
+    "-XX:-EnableDynamicAgentLoading",
+    "-Djnidispatch.preserve=true"
+  ]
+}
